@@ -1,4 +1,4 @@
-# Hey there! 👋 I'm Salem
+I'm Salem, nice to meet you!
 
 ### Software Engineer | Full Stack Developer
 
